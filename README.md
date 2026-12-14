@@ -38,7 +38,7 @@ No automation exists yet, so nobody can enter the sequence. To go live: fill `[G
 | `VITE_GUIDE_URL` | Booklet PDF link, once it exists (until then the page says the guide is on its way by email) |
 | `ALERT_EMAIL`, `RESEND_API_KEY`, `FROM_EMAIL` | Optional. Emails you if a sign-up fails to reach Kit. |
 
-Set in the Vercel project `as400-knowledge-check` on Dec 14 2026 for all environments: `KIT_API_KEY` (Sensitive) and the four tag IDs. The booking, guide and alert variables are still unset.
+Set in the Vercel project `as400-knowledge-check` on Dec 14 2026 for all environments: `KIT_API_KEY` (Sensitive), the four tag IDs, and `VITE_BOOKING_URL` = the 60-minute Calendly event "AS400 Knowledge Risk Call - Brightpoint" (swap for the GHL link once that calendar is live). The guide and alert variables are still unset.
 
 No keys are in the code. `VITE_` variables are baked in at build time, so redeploy after changing them.
 
